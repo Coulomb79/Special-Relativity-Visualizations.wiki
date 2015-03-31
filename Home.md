@@ -1,4 +1,6 @@
-Welcome to the Special-Relativity-Visualizations wiki!
+This is a test.
+
+Welcome to the Special-Relativity-Visualizations wiki.
 There have been many ways to visualize Einsteins special theory of relativity. One way to show the effects of time dilation an lorentz contraction use so called Minkowski diagrams. In these diagrams there are shown two coordinate systems: 
 - S, the system of the resting observer 
 - S', the system of the moving object
